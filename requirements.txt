@@ -1,0 +1,5 @@
+pandas
+scikit-learn
+joblib
+streamlit
+# day 7 in Colab: transformers torch
