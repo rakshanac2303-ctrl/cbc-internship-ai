@@ -1,13 +1,13 @@
 # Day 1: Set up Python, Colab and GitHub
 
-What I built: ...
+What I built: Created a simple Python program using Google Colab.
 
-What it printed: ...
-
-What I learned: ...
-
-![output](output_day1.png):Hi, I am RAKSHANA C. Today is 16 Dec 2026.
+What it printed: Hi, I am RAKSHANA C. Today is 16 Dec 2026.
 My goal for this internship: Al-Powered Smart Food Waste Reduction and Sustainable Redistribution Ecosystem for Institutional Kitchens and Food Processing Units.
+
+What I learned: Learned how to write and run Python code in Google Colab and upload files to GitHub.
+
+![output](output_day1.png):
 Python version: 3.13.18
 
 > How: open Day 1 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day1.png (that exact name) so the picture line shows it.
