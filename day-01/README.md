@@ -6,7 +6,9 @@ What it printed: ...
 
 What I learned: ...
 
-![output](output_day1.png)
+![output](output_day1.png):Hi, I am RAKSHANA C. Today is 16 Dec 2026.
+My goal for this internship: Al-Powered Smart Food Waste Reduction and Sustainable Redistribution Ecosystem for Institutional Kitchens and Food Processing Units.
+Python version: 3.13.18
 
 > How: open Day 1 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day1.png (that exact name) so the picture line shows it.
 
