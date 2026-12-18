@@ -1,10 +1,10 @@
 # Day 2: Data with pandas
 
-What I built: ...
+What I built: Loaded students.csv with pandas and ran an exploratory summary script in day-02/explore.py.
 
-What it printed: ...
+What it printed:Dataset shape, top 5 rows, missing value counts, overall average score, pass count, and branch-wise counts/averages.
 
-What I learned: ...
+What I learned:How to inspect DataFrames with read_csv, head, shape, isna().sum(), value_counts, and groupby, and what surprised me in the branch/score numbers.
 
 ![output](output_day2.png)
 
