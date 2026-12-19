@@ -1,10 +1,10 @@
 # Day 3: Your first ML model
 
-What I built: ...
+What I built: A DecisionTreeClassifier in day-03/first_model.py using scikit-learn's Iris dataset (80/20 train-test split with random_state=42) to evaluate accuracy and predict the species of a sample flower [5.1, 3.5, 1.4, 0.2].
 
-What it printed: ...
+What it printed: Train rows: 120 | Test rows: 30, Accuracy: 100.0 %, and Flower [5.1, 3.5, 1.4, 0.2] is class 0 = setosa.
 
-What I learned: ...
+What I learned: How the basic supervised ML workflow works (train_test_split → fit → predict → accuracy_score), why random_state=42 keeps results reproducible, and that 100% accuracy on a 30-row test split is a good sanity check rather than proof the model generalizes well.
 
 ![output](output_day3.png)
 
