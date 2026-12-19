@@ -1,10 +1,10 @@
 # Day 6: Spam or not? Text classification
 
-What I built: ...
+What I built: Built an SMS Spam Detection system using Python and Machine Learning. It classifies SMS messages as Spam or Ham using TF-IDF and Naive Bayes.
 
-What it printed: ...
+What it printed:Displayed the total number of messages, spam and ham counts, model accuracy, confusion matrix, and predictions for sample SMS messages. 
 
-What I learned: ...
+What I learned: Learned text preprocessing, TF-IDF vectorization, Naive Bayes classification, model training, testing, and accuracy evaluation.
 
 ![output](output_day6.png)
 
