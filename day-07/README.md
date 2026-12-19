@@ -1,10 +1,10 @@
 # Day 7: Ready-made AI with Hugging Face
 
-What I built: ...
+What I built: Built a Restaurant Review Sentiment Analysis system using Python, NLP, and the DistilBERT model to classify customer reviews as Positive or Negative.
 
-What it printed: ...
+What it printed: Displayed Positive/Negative sentiment labels and confidence scores for five restaurant reviews and saved the results in day-07/results.csv
 
-What I learned: ...
+What I learned: Learned Natural Language Processing (NLP), sentiment analysis, Transformer models, DistilBERT, text classification, and saving results in CSV files.
 
 ![output](output_day7.png)
 
