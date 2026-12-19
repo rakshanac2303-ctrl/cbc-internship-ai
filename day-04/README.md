@@ -1,10 +1,14 @@
 # Day 4: Is my model good? Evaluate it
 
-What I built: ...
+What I built: Created day-04/evaluate.py in the cbc-internship-ai repo to train a DecisionTreeClassifier on the Iris dataset (80/20 split, random_state=42), evaluate it with a confusion matrix and classification report, and demonstrate overfitting by fitting an unconstrained tree on just 15 training samples.
 
-What it printed: ...
+What it printed: The 3×3 confusion matrix (actual vs. predicted classes), per-class precision/recall/F1-score and overall accuracy for the main model, followed by the train vs. test accuracy comparison for the tiny 15-sample tree.
 
-What I learned: ...
+What I learned: Confusion matrix & classification report give much better insight than accuracy alone by showing exact misclassifications, precision, and recall per class.
+
+Overfitting happens when an unconstrained decision tree memorizes a tiny training set (very high/100% train accuracy) but fails to generalize well to unseen test data.
+
+Controlling complexity (like limiting max_depth) and using enough training data are key to building models that generalize.
 
 ![output](output_day4.png)
 
