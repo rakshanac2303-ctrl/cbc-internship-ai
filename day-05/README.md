@@ -1,10 +1,14 @@
 # Day 5: Save, load and explain your model
 
-What I built: ...
+What I built: Created day-05/save_and_predict.py in the cbc-internship-ai repo to train a DecisionTreeClassifier on the Iris dataset, save the model to day-05/model.joblib using joblib.dump, reload it with joblib.load to predict the species of three new flower samples, and print the ranked feature_importances_.
 
-What it printed: ...
+What it printed:Confirmation that day-05/model.joblib was saved, the predicted Iris species for each of the three sample flower measurements, and the four features sorted from highest to lowest importance. 
 
-What I learned: ...
+What I learned: Model persistence: Using joblib to save and load trained models allows inference programs to make predictions without retraining from scratch.
+
+Interpretability: feature_importances_ shows which input measurements contributed most to the decision tree's splits.
+
+Good practice: Always evaluate a model on a separate test split before saving it for real use, and only load .joblib files from trusted sources.
 
 ![output](output_day5.png)
 
