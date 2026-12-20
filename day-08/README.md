@@ -1,10 +1,12 @@
 # Day 8: Prompting basics
 
-What I built: ...
+What I built: A Python script (day-08/prompts.py) that generates three structured prompts—summarisation, JSON extraction, and age-appropriate explanation—saves them to day-08/prompts.md, and validates a model's JSON reply using Python's json.loads() to check for missing keys and extract skills
 
-What it printed: ...
+What it printed:Saved 3 prompts to day-08/prompts.md
+Valid JSON: True | missing keys: none
+Skills found: Python, SQL
 
-What I learned: ...
+What I learned: Giving a model a clear role, task, constraints (like word count or sentence limit), and exact output format (like a JSON schema) produces predictable, machine-readable results. Parsing the output with json.loads() catches malformed JSON early, and stripping markdown code fences or handling unexpected types makes the validation safer for real API replies.
 
 ![output](output_day8.png)
 
