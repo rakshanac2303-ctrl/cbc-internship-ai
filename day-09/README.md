@@ -1,10 +1,10 @@
 # Day 9: Embeddings and meaning search
 
-What I built: ...
+What I built: ...Built a meaning-based FAQ search system using Python, TF-IDF vectorization, and cosine similarity to find relevant answers from college FAQs.
 
-What it printed: ...
+What it printed: ...Displayed the number of numerical values in each FAQ vector and showed the best matching FAQ questions and answers for fee payment, exam dates, and portal password queries.
 
-What I learned: ...
+What I learned: ...Learned how embeddings convert text into numerical representations, how TF-IDF works, and how cosine similarity helps identify questions with similar meanings.
 
 ![output](output_day9.png)
 
