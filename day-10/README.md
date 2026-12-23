@@ -1,10 +1,10 @@
 # Day 10: A tiny RAG: answer from your notes
 
-What I built: ...
+What I built: Built a Tiny RAG system using TF-IDF and cosine similarity to retrieve relevant information from notes and answer questions.
 
-What it printed: ...
+What it printed: Printed answers based on the notes, similarity scores, source line numbers, and an "I do not know" response for unrelated questions.
 
-What I learned: ...
+What I learned: Learned the basics of Retrieval-Augmented Generation (RAG), information retrieval, cosine similarity, and how AI can generate answers using relevant information from a given knowledge source.
 
 ![output](output_day10.png)
 
