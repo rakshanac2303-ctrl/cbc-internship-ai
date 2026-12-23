@@ -1,10 +1,10 @@
 # Day 11: Plan the project
 
-What I built: ...
+What I built: ...Created a project planning checker using Python that generates a PLAN.md starter file for a Campus FAQ chatbot and verifies all the important sections.
 
-What it printed: ...
+What it printed: ...Displayed OK status for all five sections: Problem, Users, Data, Flow, and Tests. It also printed the total number of test questions.
 
-What I learned: ...
+What I learned: ...Learned how to plan an AI project, identify user problems, organize data, design workflows, and prepare test cases before development
 
 ![output](output_day11.png)
 
