@@ -1,10 +1,17 @@
 # Day 12: Build the search engine
 
-What I built: ...
+What I built: ...Built a fast FAQ search engine using TF-IDF vectorization and cosine similarity to find relevant answers from frequently asked questions.
 
-What it printed: ...
+What it printed: ...It displayed the top 3 matching FAQ questions, their answers, and similarity scores for exam date, Wi-Fi password, and girls' hostel queries.
 
-What I learned: ...
+What I learned: How TF-IDF converts text into numerical vectors.
+
+How cosine similarity finds matching questions.
+
+How to use word-level and character-level matching.
+
+How to save and load a search index using Joblib.
+
 
 ![output](output_day12.png)
 
