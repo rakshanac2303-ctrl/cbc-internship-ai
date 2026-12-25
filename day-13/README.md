@@ -1,10 +1,10 @@
 # Day 13: Add a web page with Streamlit
 
-What I built: ...
+What I built: ...Created a Campus FAQ Bot web application using Streamlit. It allows students to ask college-related questions and displays answers from the FAQ database with their sources.
 
-What it printed: ...
+What it printed: ...The app displayed the Campus FAQ Bot title, answers to fee payment questions, source details, and an unknown-answer warning for unrelated questions.
 
-What I learned: ...
+What I learned: ...Learned how to build a simple interactive web application using Streamlit, connect it with a search function, display answers, and test the app UI using Streamlit AppTest.
 
 ![output](output_day13.png)
 
