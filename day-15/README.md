@@ -1,10 +1,12 @@
 # Day 15: Submit and demo day
 
-What I built: ...
+What I built: ...Created a release-checking script to verify all required project files and run automated tests before releasing the Campus FAQ Bot.
 
-What it printed: ...
+What it printed: ...Displayed OK or MISSING for required files, showed the test results, and provided Git commands to prepare the v1.0 release.
 
-What I learned: ...
+What I learned: ...Learned how to perform project release checks, verify files, run automated tests, use Git commits and tags, and publish a project release on GitHub.
+
+
 
 ![output](output_day15.png)
 
