@@ -1,10 +1,10 @@
 # Day 14: Test, README and demo video
 
-What I built: ...
+What I built: ...Created a test script to check whether the Campus FAQ search engine returns correct answers for different college-related questions.
 
-What it printed: ...
+What it printed: ...Displayed PASS or FAIL for five test cases, including fee payment, semester exams, library location, Wi-Fi, and an unknown question.
 
-What I learned: ...
+What I learned: ...Learned how to write automated tests, validate search results, check similarity scores, and handle questions that are not available in the FAQ database.
 
 ![output](output_day14.png)
 
